@@ -1,0 +1,44 @@
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Original and cleaned datasets
+data/creditcard.csv
+data/creditcard_cleaned.csv
+data/test_samples.csv
+
+# Generated model artifacts
+models/*.pkl
+models/*.joblib
+
+# Keep project directories visible
+!data/.gitkeep
+!models/.gitkeep
+!reports/.gitkeep
+!notebooks/.gitkeep
